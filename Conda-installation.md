@@ -1,4 +1,4 @@
-### Conda installation
+### Install Conda
 
 Side note: this step may not be necessary if one uses "module" commands, but this has not been tested.
 

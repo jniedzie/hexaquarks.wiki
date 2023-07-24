@@ -20,17 +20,11 @@ make -j install
 ---
 
 ### Install HepMC3
-* prepare directories:
+* prepare directories & get the source:
 ```
-mkdir hepmc3
+mkdir -p hepmc3/build hepmc3/install
 cd hepmc3
 
-mkdir build
-mkdir install
-```
-
-* get the source:
-```
 wget http://hepmc.web.cern.ch/hepmc/releases/HepMC3-3.2.6.tar.gz
 tar xvf HepMC3-3.2.6.tar.gz
 ```

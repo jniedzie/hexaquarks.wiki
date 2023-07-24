@@ -9,6 +9,7 @@ tar xvf hepmc2.06.11.tgz
 ```
 * configure, build:
 ```
+cd build
 cmake ../HepMC-2.06.11/ \
 -DCMAKE_INSTALL_PREFIX=../install \
 -Dmomentum:STRING=GEV \

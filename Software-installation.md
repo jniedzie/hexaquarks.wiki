@@ -99,7 +99,9 @@ cd build
 cmake ../R02-02-00/ \
 -DCMAKE_INSTALL_PREFIX=../install/ \
 -DHEPMC3_ROOT_DIR=/afs/desy.de/user/j/jniedzie/hepmc3/install/ \
--DEVTGEN_PYTHIA=ON
+-DEVTGEN_PYTHIA=ON \
+-DPYTHIA8_INCLUDE_DIR=/afs/desy.de/user/j/jniedzie/pythia/install/include \
+-DPYTHIA8_LIBRARIES=/afs/desy.de/user/j/jniedzie/pythia/install/lib
 
 make -j install
 ```

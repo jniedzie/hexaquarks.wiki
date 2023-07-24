@@ -120,3 +120,9 @@ cd pythia/pythia8309
 make clean
 make -j install
 ```
+
+* in case you get some errors in the previous step, try to compile on a single thread:
+```
+make
+make install
+```

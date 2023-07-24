@@ -19,7 +19,7 @@ make -j install
 
 ---
 
- Install HepMC3
+### Install HepMC3
 * prepare directories:
 ```
 mkdir hepmc3

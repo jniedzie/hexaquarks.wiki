@@ -47,6 +47,8 @@ export PATH=$PYTHIA8/bin:$PATH
 export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$PYTHIA8/lib
 ```
 
+* run `source ~/.bash_profile`
+
 ---
 
 ### Install EvtGen

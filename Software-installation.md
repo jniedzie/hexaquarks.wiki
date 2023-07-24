@@ -33,6 +33,12 @@ cd pythia8309
 make -j install
 ```
 
+* in case you get some errors in the previous step, try to compile on a single thread:
+```
+make
+make install
+```
+
 * add pythia paths to `~/.bash_profile`:
 ```
 export PYTHIA8=/afs/desy.de/user/j/jniedzie/pythia/install

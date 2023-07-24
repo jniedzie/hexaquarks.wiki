@@ -19,6 +19,44 @@ make -j install
 
 ---
 
+ Install HepMC3
+* prepare directories:
+```
+mkdir hepmc3
+cd hepmc3
+
+mkdir build
+mkdir install
+```
+
+* get the source:
+```
+wget http://hepmc.web.cern.ch/hepmc/releases/HepMC3-3.2.6.tar.gz
+tar xvf HepMC3-3.2.6.tar.gz
+```
+
+* configure, build, and install:
+```
+cd build/
+
+cmake -DCMAKE_INSTALL_PREFIX=../install \
+-DHEPMC3_ENABLE_ROOTIO:BOOL=OFF \
+-DHEPMC3_ENABLE_PROTOBUFIO:BOOL=OFF \
+-DHEPMC3_ENABLE_TEST:BOOL=OFF \
+-DHEPMC3_INSTALL_INTERFACES:BOOL=ON \
+-DHEPMC3_BUILD_STATIC_LIBS:BOOL=OFF \
+-DHEPMC3_BUILD_DOCS:BOOL=OFF \
+-DHEPMC3_ENABLE_PYTHON:BOOL=ON \
+-DHEPMC3_PYTHON_VERSIONS=3.10 \
+-DHEPMC3_Python_SITEARCH310=~/miniconda3/lib/python3.10/site-packages \
+../HepMC3-3.2.6
+
+make -j
+make install
+```
+
+---
+
 ### Install Pythia
 * get source code, configure, and build
 ```
@@ -66,7 +104,7 @@ cd build
 
 cmake ../R02-02-00/ \
 -DCMAKE_INSTALL_PREFIX=../install/ \
--DHEPMC3_ROOT_DIR=/afs/desy.de/user/j/jniedzie/hepmc/install/ \
+-DHEPMC3_ROOT_DIR=/afs/desy.de/user/j/jniedzie/hepmc3/install/ \
 -DEVTGEN_PYTHIA=ON
 
 make -j install

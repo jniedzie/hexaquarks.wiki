@@ -101,7 +101,7 @@ cmake ../R02-02-00/ \
 -DHEPMC3_ROOT_DIR=/afs/desy.de/user/j/jniedzie/hepmc3/install/ \
 -DEVTGEN_PYTHIA=ON \
 -DPYTHIA8_INCLUDE_DIR=/afs/desy.de/user/j/jniedzie/pythia/install/include \
--DPYTHIA8_LIBRARIES=/afs/desy.de/user/j/jniedzie/pythia/install/lib
+-DPYTHIA8_LIBRARIES=/afs/desy.de/user/j/jniedzie/pythia/install/lib/libpythia8.so
 
 make -j install
 ```

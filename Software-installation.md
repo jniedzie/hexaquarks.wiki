@@ -126,3 +126,16 @@ make -j install
 make
 make install
 ```
+
+## Troubleshooting
+### Undefined reference to HepMC3 during compilation
+* It's possible that errors related to undefined references to HepMC3 libraries will occur during compilation. In that case it's possible to configure EvtGen to work with HepMC2. To do this build EvtGen with the following configuration:
+```
+cmake ../R02-02-00/ \
+-DEVTGEN_HEPMC3=OFF
+-DCMAKE_INSTALL_PREFIX=../install/ \
+-DHEPMC2_ROOT_DIR=/afs/desy.de/user/j/jniedzie/hepmc2/install/ \
+-DEVTGEN_PYTHIA=ON \
+-DPYTHIA8_INCLUDE_DIR=/afs/desy.de/user/j/jniedzie/pythia/install/include \
+-DPYTHIA8_LIBRARIES=/afs/desy.de/user/j/jniedzie/pythia/install/lib/libpythia8.so
+```

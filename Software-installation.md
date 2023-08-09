@@ -80,6 +80,7 @@ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$PYTHIA8/lib
 ```
 
 * run `source ~/.bash_profile`
+* Make sure to include those lines after conda activation, as conda redefines path to PYTHIA upon activation
 
 ---
 

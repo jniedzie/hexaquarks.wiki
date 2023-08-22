@@ -44,7 +44,9 @@ In the following lines jets are found and added to the events as particles with 
 Compile with `make hexaquarks_pythia_program`. This command also executes `cp ~/hexaquarks/pythia_files/* .`; set path accordingly if you hold the pythia files somewhere else.<br>
 Run with `./hexaquarks_pythia_program hexaquarks.cmnd output_name.hempc`
 
-Convert output to root format with `~/hexaquarks/hepmc2root/hepmc2root output_name.hepmc`
+Convert output to root format with `./hepmc2root/hepmc2root output_name.hepmc`
 
 ### Analysis
-
+In file `analysis_tools/src/HistogramSet.cpp` edit the variables that you want to make histograms of.<br>
+In file `analysis_tools/src/HistogramFiller.cpp` edit the types of particles and selection conditions.<br>
+In file `analysis_tools/src/Particle.cpp` you can some methods of Particle class that can be useful for selection.<br>

@@ -53,4 +53,5 @@ In file `analysis_tools/src/Particle.cpp` you can some methods of Particle class
 
 In `analysis_tools` use `make` to compile. `./prepare_histograms input_name.root output_name.root` will load the events from `input_name.root`, fill the histograms and save them to `output_name.root`. The variables `loop2` and `loop3` let you choose to enable 2nd and 3rd nested loop and fill the histograms with pairs and triplets of particles.
 
-`analysis_tools/printHists `
+`analysis_tools/printHists input_name.root output_dir` will draw all histograms from `input_name.root` and save them as .png files in directory `output_dir` (make sure that it exists).<br>
+`analysis_tools/printHists_other.C` is for drawing other stuff that is not drawn automatically.

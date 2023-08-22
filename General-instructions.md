@@ -27,4 +27,8 @@ id:addChannel = onMode bRatio meMode product1 product2 ...
 More information about particle properties can be found here: [Particle Data Scheme](https://pythia.org/latest-manual/ParticleDataScheme.html) <br>
 Above commands should be typed in `hexaquarks.cmnd`
 
+### Event Generation
+In `hexaquarks.cmnd` the line `Main:numberOfEvents = n` controls the number of events to generate.<br>
+In `hexaquarks_pythia_program.cc` some other settings are controlled: type and energy of collided beams, active processes, hardonic rescattering.<br>
+In line `  int hexaquarks_ids[] = {511, -511};` input the ids of the particles that imitate hexaquarks. With the line `if(is_hexaquark == false) continue;` you can choose to save only the events that contain hexaquarks.
 

@@ -32,3 +32,19 @@ In `hexaquarks.cmnd` the line `Main:numberOfEvents = n` controls the number of e
 In `hexaquarks_pythia_program.cc` some other settings are controlled: type and energy of collided beams, active processes, hardonic rescattering.<br>
 In line `  int hexaquarks_ids[] = {511, -511};` input the ids of the particles that imitate hexaquarks. With the line `if(is_hexaquark == false) continue;` you can choose to save only the events that contain hexaquarks.
 
+In the following lines jets are found and added to the events as particles with id = 99.
+```
+    slowjet.analyze(pythia.event);
+    for(int i = 0; i < slowjet.sizeJet(); i++)
+    {
+      pythia.event.append(99, 1, 0, 0, slowjet.p(i), slowjet.m(i));
+    }
+```
+
+Compile with `make hexaquarks_pythia_program`. This command also executes `cp ~/hexaquarks/pythia_files/* .`; set path accordingly if you hold the pythia files somewhere else.<br>
+Run with `./hexaquarks_pythia_program hexaquarks.cmnd output_name.hempc`
+
+Convert output to root format with `~/hexaquarks/hepmc2root/hepmc2root output_name.hepmc`
+
+### Analysis
+

@@ -50,3 +50,7 @@ Convert output to root format with `./hepmc2root/hepmc2root output_name.hepmc`
 In file `analysis_tools/src/HistogramSet.cpp` edit the variables that you want to make histograms of.<br>
 In file `analysis_tools/src/HistogramFiller.cpp` edit the types of particles and selection conditions.<br>
 In file `analysis_tools/src/Particle.cpp` you can some methods of Particle class that can be useful for selection.<br>
+
+In `analysis_tools` use `make` to compile. `./prepare_histograms input_name.root output_name.root` will load the events from `input_name.root`, fill the histograms and save them to `output_name.root`. The variables `loop2` and `loop3` let you choose to enable 2nd and 3rd nested loop and fill the histograms with pairs and triplets of particles.
+
+`analysis_tools/printHists `

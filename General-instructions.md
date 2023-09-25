@@ -46,6 +46,8 @@ Run with `./hexaquarks_pythia_program hexaquarks.cmnd output_name.hempc`
 
 Convert output to root format with `./hepmc2root/hepmc2root output_name.hepmc`
 
+`hexaquarks_pythia_program_evtgen.cc` is a version of `hexaquarks_pythia_program.cc` that uses EvtGen to decay particles. At some point during development EvtGen was dropped and it's not guaranteed that this version works properly.
+
 ### Analysis
 In file `analysis_tools/src/HistogramSet.cpp` edit the variables that you want to make histograms of.<br>
 In file `analysis_tools/src/HistogramFiller.cpp` edit the types of particles and selection conditions.<br>
@@ -55,3 +57,5 @@ In `analysis_tools` use `make` to compile. `./prepare_histograms input_name.root
 
 `analysis_tools/printHists input_name.root output_dir` will draw all histograms from `input_name.root` and save them as .png files in directory `output_dir` (make sure that it exists).<br>
 `analysis_tools/printHists_other.C` is for drawing other stuff that is not drawn automatically.
+
+`analysis_tools/event_counter input_name.root` prints information about the number of events that passed certain triggers 
